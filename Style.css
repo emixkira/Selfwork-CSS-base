@@ -1,0 +1,155 @@
+/* ==========================================
+   1. IMPORTAZIONE FONT PERSONALIZZATI (Punto 1)
+   Sorgente Google Fonts: 'Playfair Display' per i titoli, 'Poppins' per i testi
+   ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,400&family=Poppins:wght@300;400;500&display=swap');
+
+/* Reset base */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /* Applicazione del font personalizzato per i testi (Punto 1) */
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdfbf7;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Colore personalizzato applicato globalmente a tutti i titoli h1, h2 (Punto 2) */
+h1, h2 {
+    font-family: 'Playfair Display', serif; /* Font per il titolo principale/titoli (Punto 1) */
+    color: #8b4513; /* Colore personalizzato marrone cuoio/cioccolato (Punto 2) */
+}
+
+/* ==========================================
+   2. NAVBAR & DIMENSIONI LOGO (Punto 3)
+   ========================================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Gestione e sistemazione delle dimensioni del logo (Punto 3) */
+.nav-logo {
+    font-size: 26px; /* Dimensione aumentata e definita (Punto 3) */
+    font-weight: 500;
+    color: #8b4513;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+/* ==========================================
+   3. HERO SECTION CON BACKGROUND IMAGE (Punto 7)
+   ========================================== */
+.hero-section {
+    /* Inserimento di una background-image evocativa sulla cucina (Punto 7) */
+    background-image: url('https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=1600');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Sfondo oscurato sopra l'immagine per rendere leggibile il testo */
+.hero-overlay {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.hero-overlay h1 {
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.hero-overlay .subtitle {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+/* ==========================================
+   4. SEZIONE DEGLI ARTICOLI & CARD (Punto 4, 5 e 6)
+   ========================================== */
+.articles-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+}
+
+/* Sistemazione delle dimensioni delle card <article> (Punto 5) 
+   e inserimento di un background-color iniziale (Punto 4) */
+.food-card {
+    width: 350px; /* Dimensione fissa della larghezza della card (Punto 5) */
+    background-color: #fff8f2; /* Background-color iniziale color crema (Punto 4) */
+    border: 1px solid #ebdcd0;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    transition: background-color 0.3s ease, transform 0.3s ease; /* Transizione morbida */
+}
+
+/* Effetto HOVER: cambia il colore di sfondo della card quando ci si passa sopra (Punto 6) */
+.food-card:hover {
+    background-color: #f5e6d3; /* Nuovo colore di sfondo all'hover (Punto 6) */
+    transform: translateY(-5px);
+}
+
+.food-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+}
+
+/* Sistemazione delle dimensioni delle immagini contenute nelle card (Punto 5) */
+.card-image-wrapper img {
+    width: 100%; /* L'immagine si adatta perfettamente alla larghezza della card (Punto 5) */
+    height: 200px; /* Altezza fissa e proporzionata delle immagini (Punto 5) */
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Contenuto testuale interno alla card */
+.card-body {
+    margin-top: 15px;
+}
+
+.card-body span {
+    font-size: 0.95rem;
+    color: #444;
+}
+
+.card-body a {
+    color: #8b4513;
+    text-decoration: underline;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+/* ==========================================
+   5. FOOTER
+   ========================================== */
+.main-footer {
+    padding: 30px;
+    background-color: #221108;
+    color: #ebdcd0;
+    text-align: center;
+    font-size: 14px;
+}
